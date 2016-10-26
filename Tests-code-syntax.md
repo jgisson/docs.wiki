@@ -6,3 +6,9 @@ Pour faire un lien
 Toto:
     toto: value1
 ```
+
+```java
+public static void main(String[] args) {
+    System.out.println("Hello!");
+}
+```
