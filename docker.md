@@ -2,7 +2,7 @@
  Docker
  
  Rechercher une image
-	docker search cassandra
+	`docker search cassandra`
 	
  Download image
 	docker pull 
